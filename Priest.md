@@ -4,6 +4,8 @@
 
 ```
 
+--------
+
 ### Smite FOE Heal Friend
 ```
 #showtooltip  Smite
@@ -11,7 +13,7 @@
 
 ```
 
-/cast [dead] Resurrection ; Heal
+--------
 
 ### Resurrect a DEAD target OR Heal a LIVING target
 ```
