@@ -10,3 +10,11 @@
 /run if UnitCanAttack("player","target") == 1 then CastSpellByName("Smite") else CastSpellByName("Heal") end
 
 ```
+
+/cast [dead] Resurrection ; Heal
+
+### Resurrect a DEAD target OR Heal a LIVING target
+```
+/cast [dead] Resurrection ; Heal
+
+```
