@@ -1,4 +1,4 @@
 Welcome to the Wanderlust wiki!
 
-[[Quests]]
-[[Macros]]
+* [[Quests]]
+* [[Macros]]
