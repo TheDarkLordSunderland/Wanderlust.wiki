@@ -3,3 +3,10 @@
 /run function b(k)for i=1,32 do if strfind(tostring(UnitBuff("target",i)),k)then return 1 end end end if not b("Renew") then CastSpellByName("Renew")end
 
 ```
+
+### Smite FOE Heal Friend
+```
+#showtooltip  Smite
+/run if UnitCanAttack("player","target") == 1 then CastSpellByName("Smite") else CastSpellByName("Heal") end
+
+```
