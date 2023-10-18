@@ -6,7 +6,7 @@
 
 --------
 
-### Smite FOE Heal Friend
+### Smite FOE Heal FRIEND
 ```
 #showtooltip  Smite
 /run if UnitCanAttack("player","target") == 1 then CastSpellByName("Smite") else CastSpellByName("Heal") end
