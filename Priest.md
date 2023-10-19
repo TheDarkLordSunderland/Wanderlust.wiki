@@ -1,3 +1,11 @@
+### Cast Shadow Word: Pain IF Shadow Word: Pain DOES NOT exist 
+```
+/run local i,x=1,0 while UnitDebuff("target",i) do if UnitDebuff("target",i)=="Interface\\Icons\\Spell_Shadow_ShadowWordPain" then x=1 end i=i+1 end if x==0 then CastSpellByName("Shadow Word: Pain")end
+
+```
+
+--------
+
 ### Cast Renew IF Renew DOES NOT exist 
 ```
 /run function b(k)for i=1,32 do if strfind(tostring(UnitBuff("target",i)),k)then return 1 end end end if not b("Renew") then CastSpellByName("Renew")end
