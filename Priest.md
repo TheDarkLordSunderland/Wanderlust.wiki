@@ -27,7 +27,7 @@
 ### Roleplay Resurrection (1 / 2)
 ```
 #showtooltip Resurrection
-/cast [isplayer:target] {Roleplay}
+/cast [isplayer:target] [dead] {Roleplay}
 /cast [isplayer:target] [dead] Resurrection
 
 ```
@@ -35,5 +35,5 @@
 ### Roleplay Resurrection (2 / 2)
 
 ```
-/script if UnitIsDeadOrGhost("target") and  then SendChatMessage("RISE, Rat-Slapper %t.","YELL"); end
+/SendChatMessage("RISE, Rat-Slapper %t.","YELL")
 ```
