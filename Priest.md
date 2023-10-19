@@ -35,5 +35,5 @@
 ### Roleplay Resurrection (2 / 2)
 
 ```
-/SendChatMessage("RISE, Rat-Slapper %t.","YELL")
+/yell RISE, Rat-Slapper %t.
 ```
