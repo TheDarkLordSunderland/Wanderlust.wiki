@@ -17,6 +17,23 @@
 
 ### Resurrect a DEAD target OR Heal a LIVING target
 ```
-/cast [dead] Resurrection ; Heal
+/cast [isplayer:target][dead] Resurrection ; Heal
 
+```
+
+-------
+## Both of these macros must exist
+
+### Roleplay Resurrection (1 / 2)
+```
+#showtooltip Resurrection
+/cast [isplayer:target] {Roleplay}
+/cast [isplayer:target] [dead] Resurrection
+
+```
+
+### Roleplay Resurrection (2 / 2)
+
+```
+/script if UnitIsDeadOrGhost("target") and  then SendChatMessage("RISE, Rat-Slapper %t.","YELL"); end
 ```
