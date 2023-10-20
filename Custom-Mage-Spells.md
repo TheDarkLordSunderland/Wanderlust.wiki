@@ -1,6 +1,6 @@
 
+### Khadgar’s Unlocking (Rank 1)
 Lvl 18
-Khadgar’s Unlocking (Rank 1)
 Lockpicking skill 15
 Cost of Spell 0.50g
 Cost of Reagent 6s
