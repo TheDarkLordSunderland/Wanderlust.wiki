@@ -1,5 +1,7 @@
 Search for TWoW's quests here
 
-Zone
+Class
+*  [[Mage]]
 
-[[Felwood]]
+Zone
+* [[Felwood]]
