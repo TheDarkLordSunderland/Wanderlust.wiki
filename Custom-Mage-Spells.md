@@ -5,25 +5,46 @@ Lockpicking skill 15
 Cost of Spell 0.50g
 Cost of Reagent 6s
 
+-------
+### Khadgar’s Unlocking (Rank 2)
+
 Lvl 30
-Khadgar’s Unlocking (Rank 2)
+
 Lockpicking skill 75
+
 Cost of Spell 1.50g
+
 Cost of Reagent 8s
 
+-------
+
+### Khadgar’s Unlocking (Rank 3)
+
 Lvl 42
-Khadgar’s Unlocking (Rank 3)
+
 Lockpicking skill 135
+
 Cost of Quest Item 3.00g
+
 Cost of Spell 3.00g
+
 Cost of Reagent 10s
 
+-------
+
+### Khadgar’s Unlocking (Rank 4)
+
 Lvl 54
-Khadgar’s Unlocking (Rank 4)
+
 Lockpicking skill 195
+
 Cost of Quest Item 5.00g
+
 Cost of Spell 8.00g
+
 Cost of Reagent 12s
+
+-------
 
 This allows mages to unlock several items, the most common of which are:
 
