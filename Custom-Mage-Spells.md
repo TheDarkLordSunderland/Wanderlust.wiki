@@ -1,4 +1,4 @@
-### Ritual of Refreshment
+### Ritual of Refreshment (AKA Oranges)
 
 lvl 60
 
