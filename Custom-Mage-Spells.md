@@ -1,3 +1,12 @@
+### Ritual of Refreshment
+
+lvl 60
+
+Unlocked via quest further information [[]]
+
+---
+
+
 ### Khadgar’s Unlocking (Rank 1)
 
 Lvl 18
