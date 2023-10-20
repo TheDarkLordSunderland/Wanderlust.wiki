@@ -1,1 +1,1 @@
-[[Home]] | [[Macros Overview]]
+[[Home]] | [[Macros Overview]] | [[Turtle Custom Spells]]
