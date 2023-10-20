@@ -49,6 +49,8 @@ Cost of Reagent 12s
 
 -------
 
+### Khadgar’s Unlocking (Notes)
+
 This allows mages to unlock several items, the most common of which are:
 
 KU1 allows you to unlock:
