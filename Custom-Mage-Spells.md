@@ -2,7 +2,7 @@
 
 lvl 60
 
-Unlocked via quest further information [[]]
+Unlocked via quest further information [[Mage]]
 
 ---
 
