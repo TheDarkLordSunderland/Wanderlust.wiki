@@ -4,6 +4,8 @@ lvl 60
 
 Unlocked via quest further information [[Mage]]
 
+Requires Conjure Water (Rank 7) from Dire Maul
+
 ---
 
 
