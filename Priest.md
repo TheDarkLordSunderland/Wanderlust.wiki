@@ -35,8 +35,8 @@
 ### Roleplay Resurrection (1 / 2)
 ```
 #showtooltip Resurrection
-/cast [isplayer:target, dead] {Roleplay}
 /cast Resurrection
+/cast [isplayer:target, dead] {Roleplay}
 
 ```
 
