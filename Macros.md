@@ -1,1 +1,1 @@
-[[Warlock_WotLK]]
+[[Warlock_CC]]
