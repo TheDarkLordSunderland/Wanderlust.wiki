@@ -1,3 +1,5 @@
+[[GeneralMacros_CC]]
+
 [[Warlock_CC]]
 
 [[Warrior_CC]]
